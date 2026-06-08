@@ -1,0 +1,60 @@
+Program Title: Iterative Budget Tracker
+
+Author: Dan Mark Anthony C. Clores
+
+Reference: Pythonlearn-05-Iterations.pdf Core Concepts
+
+name = input("Enter your name: ")
+allowance = float(input("Enter your monthly allowance (PHP): "))
+
+
+total_expense = 0.0
+
+print("\nEnter your expenses one by one. Type 'done' when you are finished.")
+
+
+while True:
+    user_input = input("Enter expense amount or 'done': ")
+    
+  
+    if user_input.lower() == 'done':
+        break  
+        
+
+    expense_amount = float(user_input)
+    
+   
+    total_expense = total_expense + expense_amount
+
+
+remaining = allowance - total_expense
+
+print("\n========== Financial Status ==========")
+print("Student Name:", name)
+print("Total Accumulated Expenses: PHP", total_expense)
+print("Remaining Balance: PHP", remaining)
+
+
+if remaining < 0:
+    print("Status: Allowance exceeded")
+else:
+    print("Status: Allowance is enough")
+print("=======================================")
+Enter your name:  Dan Mark Clores
+Enter your monthly allowance (PHP):  8000
+
+Enter your expenses one by one. Type 'done' when you are finished.
+Enter expense amount or 'done':  500
+Enter expense amount or 'done':  500
+Enter expense amount or 'done':  349
+Enter expense amount or 'done':  602
+Enter expense amount or 'done':  764
+Enter expense amount or 'done':  238
+Enter expense amount or 'done':  done
+
+========== Financial Status ==========
+Student Name: Dan Mark Clores
+Total Accumulated Expenses: PHP 2953.0
+Remaining Balance: PHP 5047.0
+Status: Allowance is enough
+=======================================
